@@ -1,0 +1,101 @@
+customer_id,first_name,last_name,email,city,state,created_at,updated_at
+1,Sneha,Sharma,Sneha.Sharma1@Example.com,Chennai,Tamil Nadu,19-08-2024 09:00,19-08-2024 09:00
+2,Divya,Kumar,Divya.Kumar2@Example.com,Hyderabad,Telangana,11-01-2024 09:00,11-01-2024 09:00
+3,Rahul,Brown,Rahul.Brown3@Example.com,Mumbai,Maharashtra,06-12-2024 09:00,06-12-2024 09:00
+4,Aarav,Reddy,Aarav.Reddy4@Example.com,Bengaluru,Karnataka,25-08-2024 09:00,25-08-2024 09:00
+5,Aarav,Smith,Aarav.Smith5@Example.com,Bengaluru,Karnataka,22-12-2023 09:00,22-12-2023 09:00
+6,Emma,Patel,Emma.Patel6@Example.com,Mumbai,Maharashtra,25-02-2024 09:00,25-02-2024 09:00
+7,Arjun,Sharma,Arjun.Sharma7@Example.com,Bengaluru,Karnataka,31-12-2023 09:00,31-12-2023 09:00
+8,Emma,Singh,Emma.Singh8@Example.com,Chennai,Tamil Nadu,04-10-2024 09:00,04-10-2024 09:00
+9,Karthik,Singh,Karthik.Singh9@Example.com,Hyderabad,Telangana,05-11-2024 09:00,05-11-2024 09:00
+10,David,Reddy,David.Reddy10@Example.com,Chennai,Tamil Nadu,16-10-2023 09:00,16-10-2023 09:00
+11,Sara,Brown,Sara.Brown11@Example.com,Chennai,Tamil Nadu,05-11-2023 09:00,05-11-2023 09:00
+12,Priya,Iyer,Priya.Iyer12@Example.com,Pune,Maharashtra,20-10-2024 09:00,20-10-2024 09:00
+13,David,Reddy,David.Reddy13@Example.com,Pune,Maharashtra,25-07-2024 09:00,25-07-2024 09:00
+14,Sara,Brown,Sara.Brown14@Example.com,Bengaluru,Karnataka,28-12-2023 09:00,28-12-2023 09:00
+15,Rahul,Sharma,Rahul.Sharma15@Example.com,Bengaluru,Karnataka,23-11-2023 09:00,23-11-2023 09:00
+16,Meera,Reddy,Meera.Reddy16@Example.com,Bengaluru,Karnataka,06-10-2023 09:00,06-10-2023 09:00
+17,Sneha,Nair,Sneha.Nair17@Example.com,Chennai,Tamil Nadu,04-05-2024 09:00,04-05-2024 09:00
+18,Sara,Kumar,Sara.Kumar18@Example.com,Chennai,Tamil Nadu,24-06-2024 09:00,24-06-2024 09:00
+19,Karthik,Rao,Karthik.Rao19@Example.com,Hyderabad,Telangana,15-02-2024 09:00,15-02-2024 09:00
+20,Anjali,Smith,Anjali.Smith20@Example.com,Bengaluru,Karnataka,30-09-2024 09:00,30-09-2024 09:00
+21,Ravi,Nair,Ravi.Nair21@Example.com,Chennai,Tamil Nadu,06-09-2023 09:00,06-09-2023 09:00
+22,Divya,Singh,Divya.Singh22@Example.com,Hyderabad,Telangana,27-08-2024 09:00,27-08-2024 09:00
+23,Priya,Singh,Priya.Singh23@Example.com,Mumbai,Maharashtra,07-08-2024 09:00,07-08-2024 09:00
+24,Rahul,Patel,Rahul.Patel24@Example.com,Pune,Maharashtra,01-10-2023 09:00,01-10-2023 09:00
+25,John,Patel,John.Patel25@Example.com,Mumbai,Maharashtra,03-06-2024 09:00,03-06-2024 09:00
+26,Ravi,Kumar,Ravi.Kumar26@Example.com,Chennai,Tamil Nadu,12-10-2024 09:00,12-10-2024 09:00
+27,Divya,Smith,Divya.Smith27@Example.com,Pune,Maharashtra,10-08-2024 09:00,10-08-2024 09:00
+28,Emma,Brown,Emma.Brown28@Example.com,Mumbai,Maharashtra,20-06-2024 09:00,20-06-2024 09:00
+29,Divya,Kumar,Divya.Kumar29@Example.com,Pune,Maharashtra,14-04-2024 09:00,14-04-2024 09:00
+30,Rahul,Sharma,Rahul.Sharma30@Example.com,Hyderabad,Telangana,05-10-2024 09:00,05-10-2024 09:00
+31,Anjali,Nair,Anjali.Nair31@Example.com,Pune,Maharashtra,20-11-2024 09:00,20-11-2024 09:00
+32,David,Nair,David.Nair32@Example.com,Pune,Maharashtra,27-04-2024 09:00,27-04-2024 09:00
+33,Arjun,Smith,Arjun.Smith33@Example.com,Hyderabad,Telangana,09-01-2024 09:00,09-01-2024 09:00
+34,Sneha,Smith,Sneha.Smith34@Example.com,Chennai,Tamil Nadu,25-11-2023 09:00,25-11-2023 09:00
+35,John,Reddy,John.Reddy35@Example.com,Chennai,Tamil Nadu,14-05-2024 09:00,14-05-2024 09:00
+36,Anjali,Iyer,Anjali.Iyer36@Example.com,Hyderabad,Telangana,22-08-2023 09:00,22-08-2023 09:00
+37,Arjun,Smith,Arjun.Smith37@Example.com,Bengaluru,Karnataka,07-04-2024 09:00,07-04-2024 09:00
+38,Sneha,Rao,Sneha.Rao38@Example.com,Pune,Maharashtra,15-02-2024 09:00,15-02-2024 09:00
+39,Karthik,Kumar,Karthik.Kumar39@Example.com,Chennai,Tamil Nadu,28-11-2023 09:00,28-11-2023 09:00
+40,Anjali,Smith,Anjali.Smith40@Example.com,Pune,Maharashtra,09-09-2023 09:00,09-09-2023 09:00
+41,Aarav,Brown,Aarav.Brown41@Example.com,Chennai,Tamil Nadu,16-04-2024 09:00,16-04-2024 09:00
+42,Aarav,Reddy,Aarav.Reddy42@Example.com,Chennai,Tamil Nadu,30-09-2023 09:00,30-09-2023 09:00
+43,Meera,Patel,Meera.Patel43@Example.com,Hyderabad,Telangana,21-08-2024 09:00,21-08-2024 09:00
+44,Rahul,Reddy,Rahul.Reddy44@Example.com,Mumbai,Maharashtra,01-11-2023 09:00,01-11-2023 09:00
+45,Rahul,Smith,Rahul.Smith45@Example.com,Bengaluru,Karnataka,18-10-2024 09:00,18-10-2024 09:00
+46,Kavya,Smith,Kavya.Smith46@Example.com,Bengaluru,Karnataka,09-08-2024 09:00,09-08-2024 09:00
+47,Emma,Patel,Emma.Patel47@Example.com,Pune,Maharashtra,02-12-2023 09:00,02-12-2023 09:00
+48,Karthik,Rao,Karthik.Rao48@Example.com,Mumbai,Maharashtra,14-01-2024 09:00,14-01-2024 09:00
+49,Sara,Iyer,Sara.Iyer49@Example.com,Pune,Maharashtra,05-05-2024 09:00,05-05-2024 09:00
+50,Sneha,Patel,Sneha.Patel50@Example.com,Bengaluru,Karnataka,20-11-2024 09:00,20-11-2024 09:00
+51,John,Sharma,John.Sharma51@Example.com,Pune,Maharashtra,14-03-2024 09:00,14-03-2024 09:00
+52,Divya,Brown,Divya.Brown52@Example.com,Bengaluru,Karnataka,19-12-2024 09:00,19-12-2024 09:00
+53,Rahul,Sharma,Rahul.Sharma53@Example.com,Bengaluru,Karnataka,18-11-2024 09:00,18-11-2024 09:00
+54,Priya,Singh,Priya.Singh54@Example.com,Hyderabad,Telangana,03-04-2024 09:00,03-04-2024 09:00
+55,Divya,Rao,Divya.Rao55@Example.com,Mumbai,Maharashtra,04-09-2024 09:00,04-09-2024 09:00
+56,Vikram,Brown,Vikram.Brown56@Example.com,Pune,Maharashtra,24-04-2024 09:00,24-04-2024 09:00
+57,Divya,Iyer,Divya.Iyer57@Example.com,Mumbai,Maharashtra,16-09-2024 09:00,16-09-2024 09:00
+58,Sneha,Reddy,Sneha.Reddy58@Example.com,Mumbai,Maharashtra,24-06-2024 09:00,24-06-2024 09:00
+59,Emma,Nair,Emma.Nair59@Example.com,Mumbai,Maharashtra,07-10-2023 09:00,07-10-2023 09:00
+60,Priya,Reddy,Priya.Reddy60@Example.com,Hyderabad,Telangana,30-05-2024 09:00,30-05-2024 09:00
+61,John,Reddy,John.Reddy61@Example.com,Bengaluru,Karnataka,15-09-2024 09:00,15-09-2024 09:00
+62,Karthik,Smith,Karthik.Smith62@Example.com,Mumbai,Maharashtra,12-10-2024 09:00,12-10-2024 09:00
+63,Emma,Kumar,Emma.Kumar63@Example.com,Chennai,Tamil Nadu,30-04-2024 09:00,30-04-2024 09:00
+64,Divya,Reddy,Divya.Reddy64@Example.com,Mumbai,Maharashtra,05-11-2023 09:00,05-11-2023 09:00
+65,Sneha,Sharma,Sneha.Sharma65@Example.com,Pune,Maharashtra,21-10-2023 09:00,21-10-2023 09:00
+66,Aarav,Reddy,Aarav.Reddy66@Example.com,Bengaluru,Karnataka,28-09-2024 09:00,28-09-2024 09:00
+67,Emma,Iyer,Emma.Iyer67@Example.com,Mumbai,Maharashtra,04-09-2024 09:00,04-09-2024 09:00
+68,David,Sharma,David.Sharma68@Example.com,Bengaluru,Karnataka,11-06-2024 09:00,11-06-2024 09:00
+69,Aarav,Nair,Aarav.Nair69@Example.com,Chennai,Tamil Nadu,05-09-2023 09:00,05-09-2023 09:00
+70,Ravi,Rao,Ravi.Rao70@Example.com,Mumbai,Maharashtra,01-01-2024 09:00,01-01-2024 09:00
+71,Kavya,Kumar,Kavya.Kumar71@Example.com,Bengaluru,Karnataka,24-07-2024 09:00,24-07-2024 09:00
+72,Karthik,Sharma,Karthik.Sharma72@Example.com,Pune,Maharashtra,12-12-2023 09:00,12-12-2023 09:00
+73,Priya,Singh,Priya.Singh73@Example.com,Hyderabad,Telangana,27-11-2024 09:00,27-11-2024 09:00
+74,Kavya,Smith,Kavya.Smith74@Example.com,Pune,Maharashtra,03-10-2024 09:00,03-10-2024 09:00
+75,Priya,Smith,Priya.Smith75@Example.com,Hyderabad,Telangana,14-10-2023 09:00,14-10-2023 09:00
+76,Anjali,Reddy,Anjali.Reddy76@Example.com,Pune,Maharashtra,18-11-2024 09:00,18-11-2024 09:00
+77,Divya,Nair,Divya.Nair77@Example.com,Hyderabad,Telangana,28-08-2023 09:00,28-08-2023 09:00
+78,Divya,Brown,Divya.Brown78@Example.com,Pune,Maharashtra,02-12-2024 09:00,02-12-2024 09:00
+79,Rahul,Nair,Rahul.Nair79@Example.com,Pune,Maharashtra,08-03-2024 09:00,08-03-2024 09:00
+80,John,Rao,John.Rao80@Example.com,Bengaluru,Karnataka,15-01-2024 09:00,15-01-2024 09:00
+81,John,Patel,John.Patel81@Example.com,Chennai,Tamil Nadu,03-06-2024 09:00,03-06-2024 09:00
+82,Vikram,Rao,Vikram.Rao82@Example.com,Mumbai,Maharashtra,14-07-2024 09:00,14-07-2024 09:00
+83,Rahul,Sharma,Rahul.Sharma83@Example.com,Mumbai,Maharashtra,08-02-2024 09:00,08-02-2024 09:00
+84,Sneha,Reddy,Sneha.Reddy84@Example.com,Pune,Maharashtra,04-09-2024 09:00,04-09-2024 09:00
+85,Arjun,Kumar,Arjun.Kumar85@Example.com,Chennai,Tamil Nadu,28-09-2023 09:00,28-09-2023 09:00
+86,Rahul,Patel,Rahul.Patel86@Example.com,Chennai,Tamil Nadu,30-07-2024 09:00,30-07-2024 09:00
+87,Anjali,Iyer,Anjali.Iyer87@Example.com,Pune,Maharashtra,28-12-2023 09:00,28-12-2023 09:00
+88,Meera,Brown,Meera.Brown88@Example.com,Pune,Maharashtra,18-12-2024 09:00,18-12-2024 09:00
+89,Meera,Reddy,Meera.Reddy89@Example.com,Bengaluru,Karnataka,09-08-2024 09:00,09-08-2024 09:00
+90,Sneha,Reddy,Sneha.Reddy90@Example.com,Pune,Maharashtra,04-10-2024 09:00,04-10-2024 09:00
+91,Arjun,Rao,Arjun.Rao91@Example.com,Pune,Maharashtra,06-09-2024 09:00,06-09-2024 09:00
+92,John,Patel,John.Patel92@Example.com,Chennai,Tamil Nadu,08-04-2024 09:00,08-04-2024 09:00
+93,Kavya,Rao,Kavya.Rao93@Example.com,Hyderabad,Telangana,05-11-2024 09:00,05-11-2024 09:00
+94,Emma,Rao,Emma.Rao94@Example.com,Hyderabad,Telangana,21-12-2024 09:00,21-12-2024 09:00
+95,John,Kumar,John.Kumar95@Example.com,Chennai,Tamil Nadu,01-10-2024 09:00,01-10-2024 09:00
+96,Ravi,Smith,Ravi.Smith96@Example.com,Mumbai,Maharashtra,10-03-2024 09:00,10-03-2024 09:00
+97,Aarav,Reddy,Aarav.Reddy97@Example.com,Hyderabad,Telangana,27-08-2023 09:00,27-08-2023 09:00
+98,Vikram,Smith,Vikram.Smith98@Example.com,Hyderabad,Telangana,22-10-2023 09:00,22-10-2023 09:00
+99,Sara,Brown,Sara.Brown99@Example.com,Pune,Maharashtra,08-10-2024 09:00,08-10-2024 09:00
+100,Emma,Kumar,Emma.Kumar100@Example.com,Hyderabad,Telangana,18-07-2024 09:00,18-07-2024 09:00
